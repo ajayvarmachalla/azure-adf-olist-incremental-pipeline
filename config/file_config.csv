@@ -1,0 +1,10 @@
+file_name,source_container,target_container
+olist_customers_dataset.csv,landing,bronze
+olist_orders_dataset.csv,landing,bronze
+olist_order_items_dataset.csv,landing,bronze
+olist_order_payments_dataset.csv,landing,bronze
+olist_order_reviews_dataset.csv,landing,bronze
+olist_products_dataset.csv,landing,bronze
+olist_sellers_dataset.csv,landing,bronze
+olist_geolocation_dataset.csv,landing,bronze
+product_category_name_translation.csv,landing,bronze
