@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "your-data-factory-name"
+        },
+        "projectdatalake_accountKey": {
+            "value": ""
+        },
+        "projectdatalake_properties_typeProperties_url": {
+            "value": "https://yourstorageaccount.dfs.core.windows.net/"
+        }
+    }
+}
