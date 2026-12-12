@@ -1,6 +1,6 @@
 ## Project Architecture
 
-![Azure Data Factory Architecture](architecture/olist-adf-architecture.svg)
+![Azure Data Factory Architecture](olist-adf-architecture.svg)
 
 The architecture follows a metadata-driven ingestion approach using a master orchestration pipeline and a reusable incremental child pipeline.
 
